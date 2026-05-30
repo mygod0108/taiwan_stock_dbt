@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_stock_data # 這是我們給這個資料源取的代號
+    database: TAIWAN_STOCK # 指向 Snowflake 的資料庫
+    schema: PUBLIC            # 指向 Snowflake 的 Schema
+    tables:
+      - name: TWSE_PURE_STOCKS # 這是我們實際的表格名稱
